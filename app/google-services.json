@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "265230755502",
+    "project_id": "istre3",
+    "storage_bucket": "istre3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:265230755502:android:82a36ac06680ed117eef3f",
+        "android_client_info": {
+          "package_name": "com.istre3.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzYFeQ-MaCkxGSvGlzGuboQUPmOrIAZPQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
